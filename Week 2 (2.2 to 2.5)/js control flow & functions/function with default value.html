@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" , initial-scale="1.0" />
+        <title>function with default value</title>
+        <script>
+            function say(name, age) {
+                return (`My name is ${name}. This year I'm turning ${age}`)
+            }
+
+            console.log(say("GAIA", 1))
+
+            function say(name, age=0) {
+                return (`My name is ${name}. I'm ${age} this year`)
+            }
+
+            say("GAIA")
+        </script>
+    </head>
+    <body>
+        <h1>function with default value</h1>
+    </body>
+</html>

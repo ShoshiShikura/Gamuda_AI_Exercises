@@ -1,0 +1,17 @@
+path: .
+train: data/images/train
+val: data/images/val
+test: data/images/test
+
+names:
+  0: helmet
+  1: gloves
+  2: vest
+  3: boots
+  4: googles
+  5: none
+  6: Person
+  7: no_helmet
+  8: no_goggle
+  9: no_gloves
+  10: no_boots

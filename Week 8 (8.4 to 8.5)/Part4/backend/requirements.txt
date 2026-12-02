@@ -1,0 +1,8 @@
+langchain-google-genai
+langchain-community
+python-dotenv
+langchain
+fastapi[standard]
+uvicorn[standard]
+pypdf
+streamlit

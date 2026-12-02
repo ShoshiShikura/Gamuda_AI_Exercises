@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" , initial-scale="1.0" />
+        <title>sentinel-control loops (while)</title>
+        <script>
+            let number = 0;
+            let total = 0;
+
+            while (number < 8) {
+                number = Math.floor(Math.random() * 10 + 1);
+                console.log(number);
+                total += number;
+            }
+            
+            console.log("The sum of number < 8 is " + total);
+        </script>
+    </head>
+    <body>
+        <h1>sentinel-control loops (while)</h1>
+    </body>
+</html>

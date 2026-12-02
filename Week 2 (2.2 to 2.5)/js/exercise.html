@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" , initial-scale="1.0" />
+        <title>codingExercise</title>
+        <script>
+            // let hobbies = ["reading", "hiking", "photography"];
+            // let pet = ["dog", "cat"];
+            // let favFood = ["pizza", "sushi","chocolate"];
+            // let student1 = {
+            //     firstName: "Sarah",
+            //     lastName: "Johnson",
+            //     age: 19
+            // };
+
+            let exercise = {
+                hobbies: ["reading", "hiking", "photography", "swimming", "basketball"],
+                firstName: ["Sarah", "Mikael", "Steve", "Isaac", "Johnson"],
+                lastName: ["Sarah", "Mikael", "Steve", "Isaac", "Johnson"],
+                pet: ["dog", "cat", "worm", "snake", "godzilla"],
+                favFood: ["pizza", "sushi", "chocolate", "apple", "pear"]
+            };
+
+            //exercise.favFood= ["pizza", "sushi", "chocolate"];
+            //exercise.firstName = "Sarah";
+            //exercise.lastName = "Johnson";
+            //exercise.hobbies = ["reading", "hiking", "photography"];
+            //exercise.pet = ["dog", "cat"];
+            let select = {
+                favFoodNew: exercise.favFood,
+                petNew: exercise.pet,
+                hobbies: exercise.hobbies,
+                firstName: exercise.firstName,
+                lastName: exercise.lastName
+            };
+
+            exercise.favFoodNew = select.favFood;
+            //console.log("favouriteFood:" + select.favFoodNew);
+            console.log(select.favFoodNew);
+            //console.log(exercise);
+        </script>
+    </head>
+    <body>
+        <h1>Coding Exercise 1.3</h1>
+    </body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" , initial-scale="1.0" />
+        <title>coding exercise 1</title>
+        <script>
+            let num = 3;
+            age = Number(prompt("enter our age: "));
+
+            // TODO: Complete the if-else statements
+            // Age categories:
+            // 0-12: Child
+            // 13-19: Teenager
+            // 20-64: Adult
+            // 65-100: Senior
+            // 100+: Hmmmm
+            // Invalid: Less then 0
+
+
+            if (age >= 0 && age <= 12) {
+                console.log("Child");
+            } else if (age >= 13 && age <= 19){
+                console.log("Teenager");
+            } else if (age >= 20 && age <= 64){
+                console.log("Adult");
+            } else if (age >= 65 && age <= 100){
+                console.log("Senior");
+            } else if (age >= 101){
+                console.log("How come still survive?");
+            } else {
+                console.log("Invalid age");
+            }
+
+        </script>
+    </head>
+    <body>
+        <h1>coding exercise 1</h1>
+    </body>
+</html>

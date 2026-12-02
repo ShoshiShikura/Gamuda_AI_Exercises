@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comple CSS Tutorial - From Basics to Advanced</title>
+    <link rel="stylesheet" href="example.css"/>
+    <style>
+        /* Simply styling demo boxes */
+        .css-example {
+            background-color: rgba(253, 251, 251, 0.87);
+            padding: 20px;
+            margin: 10px;
+            border: 3px solid #d4a574;
+
+            padding: 30px;
+            /* max-width: 500px; */
+            /* margin: 0 auto; */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .css-example h4 {
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <style>
+        .blue-text {
+            color: rgb(0, 79, 224);
+            font-weight: bold;
+            font-size: 25px;
+        }
+    </style>
+    <!-- 1. Inline CSS Example -->
+    <div class="css-example">
+        <h4>1. Inline CSS Example (Highest priority)</h4>
+        <p style="color: red; font-size: 18px">
+            This text uses inline CSS styling : red and 18px
+        </p>
+    </div>
+    
+    <!-- 2. Internal CSS Example -->
+    <div class="css-example">
+        <h4>2. Inline CSS Example (Medium priority)</h4>
+        <p class="blue-text">
+            This text uses internal CSS styling : blue and 25px
+        </p>
+    </div>
+
+    <!-- 3. External CSS Example -->
+    <div class="css-example">
+        <h4>3. External CSS Example (Lowest priority)</h4>
+        <p class="external-css">
+            This text uses external CSS styling : orange and 25px
+        </p>
+    </div>
+
+    <div class="css-example selector-demo">
+        <h4>4. Element selector example</h4>
+        <h3>This heading is yellow background</h3>
+        <p>This paragraph text is purple</p>
+        <style>
+            .selector-demo p {
+                color: purple;
+            }
+            .selector-demo h3 {
+                background-color: yellow;
+                padding: 5px;
+            }
+        </style>
+    </div>
+
+    <div class="css-example">
+        <h4>5. Class Selector Example:</h4>
+        <p class="highlight">Highlighted paragraph</p>
+        <span class="large-text">Large text</span>
+        <style>
+            .highlight {
+                background-color: green;
+                padding: 50px;
+            }
+            .large-text {
+                font-size: 24px;
+            }
+        </style>
+    </div>
+        /* asdasdasd */
+    <div class="css-example">
+        <h4>6. ID Selectors Example</h4>
+
+        <p id="special-paragraph">This is a special paragraph</p>
+        <p id="fancy-text">
+            This paragraph has fancy styling with margin, font, and colors
+        </p>
+        <p id="highlighted-box">
+            This paragraph demonstrates box model properties and typography
+        </p>
+
+        <style>
+            #special-paragraph {
+                color: red;
+                font-weight: bold;
+                border: 2px solid red;
+                padding: 10px;
+            }
+
+            #fancy-text {
+                color: #c3ec50;
+                background-color: #ecf0f1;
+                font-family: "Georgia", serif;
+                font-size: 18px;
+                font-style: italic;
+                margin: 20px 0;
+                padding: 15px 25px;
+                border-left: 5px solid #3498db;
+                border-radius: 8px;
+                line-height: 1.6;
+            }
+
+            #highlighted-box {
+                color: white;
+                background-color: #e74c3c;
+                font-family: "Arial", sans-serif;
+                font-size: 16px;
+                font-weight: 600;
+                text-align: center;
+                margin: 25px 10px;
+                padding: 20px;
+                border:3px dashed #000000;
+                border-radius: 15px;
+                box-shadow: 0 4px 8px rgba(156, 85, 189, 0);
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+        </style>
+    </div>
+
+    <div class="css-example">
+        <h4>7. Attribute Selectors Example:</h4>
+        <p>Different input types with attribute-specific styling</p>
+        <div class="attr-demo" align="center">
+            <input type="text" placeholder="Text input (blue border)"/>
+            <br /><br />
+            <input type="email" placeholder="Email input (green border)"/>
+            <br /><br />
+            <input type="password" placeholder="Password input (red border)"/>
+            <br /><br />
+            <input type="submit" value="Submit Button (Purple)"/>
+        </div>
+    </div>
+</body>
+</html>

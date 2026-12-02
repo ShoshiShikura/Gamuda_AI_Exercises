@@ -1,0 +1,16 @@
+# DB_USER = "postgres"
+# DB_PASSWORD = "ItsMeSho"
+# DB_HOST = "localhost"
+# DB_PORT = "5432"
+# DB_NAME = "spikspitch"
+
+DB_HOST="aws-0-ap-northeast-1.pooler.supabase.com"
+DB_PORT="5432"
+DB_NAME="postgres"
+DB_USER="postgres.kmlsjhxqncyjgpmpnhsj"
+DB_PASSWORD="SpikSpitchAIC"
+
+# Email Verification
+SMTP_USER="spikspitch@gmail.com"
+SMTP_APP_PASSWORD="rnyh ueyx sojd rkog"
+FRONTEND_URL="http://localhost:5173"

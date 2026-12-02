@@ -1,0 +1,12 @@
+langchain
+langchain-google-genai
+langchain-mcp-adapters
+mcp
+python-dotenv
+sqlalchemy
+psycopg[binary]
+opencv-python
+scipy
+scikit-image
+matplotlib
+ultralytics

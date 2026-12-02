@@ -1,0 +1,337 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&display=swap');
+
+/* Body styling */
+body {
+    background-color: #faf7f0;
+    font-family: "Playfair Display", serif;
+    padding: 20px;
+    margin: 0;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.ingredient-card {
+    color: black;
+    line-height: 1.5;
+    background-color: #fcf2ce1a;
+    padding: 15px;
+    border-radius: 5px;
+    /* border-left: 4px solid #f59e0b; */
+    margin-bottom: 20px;
+    font-size: 1.05em;
+}
+
+/* Recipe card styling */
+.recipe-card {
+    background-color: white;
+    padding: 30px;
+    max-width: 500px;
+    margin: 0 auto;
+    border: 3px solid #d4a574;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Recipe image styling */
+.recipe-image {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.recipe-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid #d4a574;
+}
+
+/* Recipe title styling */
+.recipe-title {
+    color: #8b4513;
+    text-align: center;
+    font-size: 2em;
+    margin: 20px 0 10px 0;
+}
+
+/* Prep time styling */
+.prep-time {
+    color: #666666a6;
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+}
+
+/* Section titles styling */
+.section-title {
+    color: #000000;
+    /* text-decoration: underline; */
+    font-size: 1.3em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Ingredients list styling */
+.ingredients-list {
+    color: #1e3a8a;
+    line-height: 1.6;
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.ingredients-list li {
+    margin-bottom: 5px;
+    font-size: 1.05em;
+}
+
+/* Instructions styling */
+.instructions {
+    color: black;
+    line-height: 1.5;
+    background-color: #fcf2ce59;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #f59e0b;
+    margin-bottom: 20px;
+    font-size: 1.05em;
+}
+
+/* Difficulty styling */
+.difficulty {
+    color: #57bd14bd;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.2em;
+    background-color: #d3f5bf;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* Bonus: Hover effects */
+.recipe-card:hover {
+    transform: translate(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3 ease;
+}
+
+.recipe-image img:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+
+/* Background */
+@keyframes move {
+    100% {
+        transform: translate3d(0, 0, 1px) rotate(360deg);
+    }
+}
+
+.background {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.background span {
+    width: 20vmin;
+    height: 20vmin;
+    border-radius: 20vmin;
+    backface-visibility: hidden;
+    position: absolute;
+    animation: move;
+    animation-duration: 30;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+.background span:nth-child(0) {
+    color: #e2f7df;
+    top: 53%;
+    left: 72%;
+    animation-duration: 71s;
+    animation-delay: -159s;
+    transform-origin: -15vw -12vh;
+    box-shadow: -40vmin 0 5.426190701688239vmin currentColor;
+}
+.background span:nth-child(1) {
+    color: #faf8f9;
+    top: 63%;
+    left: 93%;
+    animation-duration: 74s;
+    animation-delay: -56s;
+    transform-origin: -19vw 1vh;
+    box-shadow: 40vmin 0 5.805231280467255vmin currentColor;
+}
+.background span:nth-child(2) {
+    color: #e2f7df;
+    top: 77%;
+    left: 80%;
+    animation-duration: 73s;
+    animation-delay: -165s;
+    transform-origin: 18vw 1vh;
+    box-shadow: -40vmin 0 5.163778980943672vmin currentColor;
+}
+.background span:nth-child(3) {
+    color: #fff2ec;
+    top: 69%;
+    left: 22%;
+    animation-duration: 160s;
+    animation-delay: -107s;
+    transform-origin: -1vw -23vh;
+    box-shadow: -40vmin 0 5.51274851881287vmin currentColor;
+}
+.background span:nth-child(4) {
+    color: #faf8f9;
+    top: 49%;
+    left: 26%;
+    animation-duration: 172s;
+    animation-delay: -13s;
+    transform-origin: 24vw 0vh;
+    box-shadow: 40vmin 0 5.578646737996994vmin currentColor;
+}
+.background span:nth-child(5) {
+    color: #fff2ec;
+    top: 87%;
+    left: 81%;
+    animation-duration: 10s;
+    animation-delay: -22s;
+    transform-origin: 18vw -1vh;
+    box-shadow: -40vmin 0 5.288142742657071vmin currentColor;
+}
+.background span:nth-child(6) {
+    color: #faf8f9;
+    top: 66%;
+    left: 53%;
+    animation-duration: 111s;
+    animation-delay: -64s;
+    transform-origin: 18vw 11vh;
+    box-shadow: -40vmin 0 5.02262807772815vmin currentColor;
+}
+.background span:nth-child(7) {
+    color: #faf8f9;
+    top: 41%;
+    left: 46%;
+    animation-duration: 105s;
+    animation-delay: -71s;
+    transform-origin: 6vw -16vh;
+    box-shadow: 40vmin 0 5.755671422446245vmin currentColor;
+}
+.background span:nth-child(8) {
+    color: #faf8f9;
+    top: 49%;
+    left: 15%;
+    animation-duration: 184s;
+    animation-delay: -139s;
+    transform-origin: 23vw -21vh;
+    box-shadow: -40vmin 0 5.212333970998638vmin currentColor;
+}
+.background span:nth-child(9) {
+    color: #e2f7df;
+    top: 57%;
+    left: 6%;
+    animation-duration: 96s;
+    animation-delay: -153s;
+    transform-origin: -20vw 24vh;
+    box-shadow: -40vmin 0 5.1076669084241vmin currentColor;
+}
+.background span:nth-child(10) {
+    color: #faf8f9;
+    top: 56%;
+    left: 57%;
+    animation-duration: 126s;
+    animation-delay: -163s;
+    transform-origin: 17vw 7vh;
+    box-shadow: 40vmin 0 5.74890239877694vmin currentColor;
+}
+.background span:nth-child(11) {
+    color: #fff2ec;
+    top: 57%;
+    left: 22%;
+    animation-duration: 169s;
+    animation-delay: -168s;
+    transform-origin: 17vw -13vh;
+    box-shadow: -40vmin 0 5.26158920953754vmin currentColor;
+}
+.background span:nth-child(12) {
+    color: #e2f7df;
+    top: 53%;
+    left: 83%;
+    animation-duration: 200s;
+    animation-delay: -152s;
+    transform-origin: -7vw 7vh;
+    box-shadow: -40vmin 0 5.418395917975615vmin currentColor;
+}
+.background span:nth-child(13) {
+    color: #e2f7df;
+    top: 16%;
+    left: 92%;
+    animation-duration: 129s;
+    animation-delay: -132s;
+    transform-origin: -5vw -9vh;
+    box-shadow: 40vmin 0 5.306254256914556vmin currentColor;
+}
+.background span:nth-child(14) {
+    color: #e2f7df;
+    top: 7%;
+    left: 71%;
+    animation-duration: 69s;
+    animation-delay: -139s;
+    transform-origin: -6vw -13vh;
+    box-shadow: -40vmin 0 5.741830999943714vmin currentColor;
+}
+.background span:nth-child(15) {
+    color: #fff2ec;
+    top: 54%;
+    left: 42%;
+    animation-duration: 45s;
+    animation-delay: -135s;
+    transform-origin: -10vw -13vh;
+    box-shadow: 40vmin 0 5.1284674613073475vmin currentColor;
+}
+.background span:nth-child(16) {
+    color: #fff2ec;
+    top: 11%;
+    left: 48%;
+    animation-duration: 143s;
+    animation-delay: -96s;
+    transform-origin: 23vw 2vh;
+    box-shadow: -40vmin 0 5.959982674440139vmin currentColor;
+}
+.background span:nth-child(17) {
+    color: #faf8f9;
+    top: 27%;
+    left: 12%;
+    animation-duration: 147s;
+    animation-delay: -77s;
+    transform-origin: 25vw -10vh;
+    box-shadow: 40vmin 0 5.255754562895822vmin currentColor;
+}
+.background span:nth-child(18) {
+    color: #fff2ec;
+    top: 32%;
+    left: 7%;
+    animation-duration: 199s;
+    animation-delay: -131s;
+    transform-origin: -14vw 2vh;
+    box-shadow: -40vmin 0 5.259223694573909vmin currentColor;
+}
+.background span:nth-child(19) {
+    color: #fff2ec;
+    top: 65%;
+    left: 54%;
+    animation-duration: 43s;
+    animation-delay: -6s;
+    transform-origin: 2vw 21vh;
+    box-shadow: -40vmin 0 5.494726871335458vmin currentColor;
+}
+
